@@ -222,7 +222,7 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 900;
-  font-size: clamp(14px, 1.65vw, 34px);
+  font-size: clamp(16px, min(1.92vw, 3.4vh), 74px);
   text-shadow:
     0 0 10px rgba(255, 50, 50, 0.45),
     1px 1px 3px rgba(0, 0, 0, 0.9);
@@ -248,7 +248,7 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 800;
-  font-size: clamp(13px, 1.38vw, 28px);
+  font-size: clamp(13px, min(1.48vw, 2.7vh), 58px);
   text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.9);
   letter-spacing: 0.3px;
   white-space: nowrap;
@@ -259,7 +259,7 @@ hr.divider {
    ============================================================================ */
 .container {
   display: grid;
-  grid-template-columns: 24fr 23fr 24fr 24fr 29fr;
+  grid-template-columns: 23.5fr 23fr 24fr 23.5fr 30fr;
   width: 100%;
   height: 100%;
   min-height: 0;
@@ -286,10 +286,10 @@ hr.divider {
 
 .loteria-row {
   display: grid;
-  grid-template-columns: 45% 55%;
-  column-gap: 0.2vw;
+  grid-template-columns: 42% 58%;
+  column-gap: 0.15vw;
   align-items: center;
-  padding: 0 0.45vw;
+  padding: 0 0.35vw;
   border-bottom: 1px solid rgba(255, 255, 255, 0.11);
   min-height: 0;
 }
@@ -309,8 +309,8 @@ hr.divider {
   justify-content: flex-start;
   align-items: center;
   font-weight: 800;
-  font-size: clamp(10px, 1.05vw, 22px);
-  letter-spacing: 0.35px;
+  font-size: clamp(10px, min(1.0vw, 1.85vh), 38px);
+  letter-spacing: 0.25px;
   white-space: nowrap;
   padding-left: 0.1vw;
 }
@@ -325,10 +325,10 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 900;
-  font-size: clamp(16px, 2.02vw, 41px);
-  letter-spacing: 0.7px;
+  font-size: clamp(18px, min(2.38vw, 4.1vh), 92px);
+  letter-spacing: 0.35px;
   white-space: nowrap;
-  line-height: 1;
+  line-height: 0.95;
 }
 
 /* ============================================================================
@@ -387,7 +387,7 @@ hr.divider {
   border-radius: 0 0 clamp(6px, 0.55vw, 11px) clamp(6px, 0.55vw, 11px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.36);
   display: grid;
-  grid-template-columns: 1.12fr repeat(4, 1fr);
+  grid-template-columns: 1.02fr repeat(4, 1fr);
   grid-template-rows: repeat(9, minmax(0, 1fr));
   align-items: stretch;
   overflow: hidden;
@@ -396,7 +396,7 @@ hr.divider {
 /* Tabla Resumen Semanal (7 columnas x 6 filas) */
 .container-table3 {
   width: 100%;
-  height: 86%;
+  height: 100%;
   min-height: 0;
   background: linear-gradient(180deg, rgba(5, 22, 64, 0.78) 0%, rgba(9, 36, 94, 0.66) 100%);
   border: 1px solid rgba(255, 255, 255, 0.24);
@@ -404,7 +404,7 @@ hr.divider {
   border-radius: 0 0 clamp(6px, 0.55vw, 11px) clamp(6px, 0.55vw, 11px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.36);
   display: grid;
-  grid-template-columns: 1.18fr repeat(6, 1fr);
+  grid-template-columns: 1.02fr repeat(6, 1fr);
   grid-template-rows: repeat(6, minmax(0, 1fr));
   align-items: stretch;
   overflow: hidden;
@@ -454,9 +454,9 @@ hr.divider {
   justify-content: flex-start;
   align-items: center;
   font-weight: 800;
-  font-size: clamp(10px, 1.05vw, 21px);
-  letter-spacing: 0.35px;
-  padding-left: 0.45vw;
+  font-size: clamp(10px, min(0.96vw, 1.85vh), 36px);
+  letter-spacing: 0.25px;
+  padding-left: 0.35vw;
   background: rgba(3, 14, 42, 0.36);
   border-right: 1px solid rgba(255, 255, 255, 0.16);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
@@ -480,11 +480,11 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 900;
-  font-size: clamp(14px, 1.72vw, 34px);
+  font-size: clamp(16px, min(2.18vw, 3.65vh), 84px);
   border-right: 1px solid rgba(255, 255, 255, 0.16);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  letter-spacing: 0.7px;
-  line-height: 1;
+  letter-spacing: 0.45px;
+  line-height: 0.95;
   white-space: nowrap;
 }
 
@@ -493,7 +493,7 @@ hr.divider {
   text-shadow: none;
   font-weight: 600;
   letter-spacing: 2px;
-  font-size: clamp(12px, 1.35vw, 26px);
+  font-size: clamp(13px, min(1.45vw, 2.5vh), 52px);
 }
 
 .table__item8 {
@@ -505,11 +505,11 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 900;
-  font-size: clamp(13px, 1.52vw, 30px);
+  font-size: clamp(14px, min(1.88vw, 4.3vh), 76px);
   border-right: 1px solid rgba(255, 255, 255, 0.16);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  letter-spacing: 0.55px;
-  line-height: 1;
+  letter-spacing: 0.15px;
+  line-height: 0.95;
   white-space: nowrap;
 }
 
@@ -563,7 +563,7 @@ hr.divider {
   height: 100%;
   min-height: 0;
   display: grid;
-  grid-template-columns: 1.25fr 0.72fr 1.25fr 0.54fr;
+  grid-template-columns: 1.12fr 0.62fr 1.48fr 0.48fr;
   align-items: center;
   padding: 0 0.45vw;
   gap: 0.25vw;
@@ -620,9 +620,9 @@ hr.divider {
 
 .table__item9 h1 {
   margin: 0;
-  font-size: clamp(18px, 2.15vw, 43px);
+  font-size: clamp(22px, min(2.75vw, 5.4vh), 108px);
   font-weight: 900;
-  letter-spacing: 0.4px;
+  letter-spacing: 0.25px;
 }
 
 .table__item10 {
@@ -800,7 +800,7 @@ hr.divider {
   justify-content: center;
   align-items: center;
   font-weight: 900;
-  font-size: clamp(26px, 3.2vw, 64px);
+  font-size: clamp(32px, min(4.2vw, 7.4vh), 160px);
   text-shadow:
     0 4px 10px rgba(0, 0, 0, 0.9),
     0 0 18px rgba(255, 255, 255, 0.16);
@@ -859,7 +859,7 @@ hr.divider {
   width: 100%;
   height: 100%;
   display: grid;
-  grid-template-columns: 0.95fr 0.72fr 1.25fr 0.98fr;
+  grid-template-columns: 0.9fr 0.62fr 1.52fr 0.86fr;
   column-gap: 0.25vw;
   align-items: center;
   padding: 0 0.2vw;
@@ -905,7 +905,7 @@ hr.divider {
 
 .table__item12 h1 {
   margin: 0;
-  font-size: clamp(16px, 1.9vw, 38px);
+  font-size: clamp(20px, min(2.45vw, 4.4vh), 96px);
   font-weight: 900;
 }
 
@@ -930,9 +930,9 @@ hr.divider {
   border-radius: 50%;
   text-decoration: underline;
   font-weight: 900;
-  font-size: clamp(16px, min(1.85vw, 3.4vh), 36px);
-  width: clamp(38px, min(4.2vw, 7.5vh), 80px);
-  height: clamp(38px, min(4.2vw, 7.5vh), 80px);
+  font-size: clamp(19px, min(2.25vw, 4.2vh), 88px);
+  width: clamp(42px, min(4.65vw, 8.2vh), 160px);
+  height: clamp(42px, min(4.65vw, 8.2vh), 160px);
   box-shadow:
     0 5px 10px rgba(0, 0, 0, 0.58),
     inset 0 2px 3px rgba(255, 255, 255, 0.35);
